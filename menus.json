@@ -226,8 +226,20 @@
     "url": "https://hotelsabotin.com/posebne-ponudbe/malice-in-kosila-sa/",
     "menu": [
       {
-        "main": "Ker podatki trenutno niso na voljo, meni še ni naložen. Prosimo, poskusite kasneje",
-        "detail": "",
+        "main": "Juha iz stročnic",
+        "detail": "Piščančji file v omaki z štruklji in kuhano zelenjavo, Solata",
+        "price": "",
+        "tags": []
+      },
+      {
+        "main": "Zimska solata z lignji in opečenim kruhom",
+        "detail": "Solata",
+        "price": "",
+        "tags": []
+      },
+      {
+        "main": "Fregola z zelenjavo in korenčkovim čipsom",
+        "detail": "Solata",
         "price": "",
         "tags": []
       }
