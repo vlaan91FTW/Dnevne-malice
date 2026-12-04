@@ -239,43 +239,43 @@
     "url": "https://www.restavracija-vrtnica.si/",
     "menu": [
       {
-        "main": "Goveja juha ali kremna juha iz svežega janeža s kislo smetano File piščanca v masleni omaki s suhim žajbljem, pražen krompir Solata.",
+        "main": "Goveja juha ali juha iz mešanih gob s suhim timijanom Svinjski kare, obložen z edamcem, svežim pomidorom in baziličnim pestom, maslen krompir s svežim peteršiljem Solata.",
         "detail": "",
         "price": "9,40 €",
         "tags": []
       },
       {
-        "main": "Zelenjavni krožnik: pražen krompir, kremna špinača, jajčevci z žara",
+        "main": "Zelenjavni krožnik: maslen krompir s svežim peteršiljem, kremna špinača, zelenjavni polpet",
         "detail": "",
         "price": "5,90 €",
         "tags": []
       },
       {
-        "main": "Svinjski kare v omaki gozdnih gob, priloga po izbiri",
-        "detail": "",
-        "price": "8,20 €",
-        "tags": []
-      },
-      {
-        "main": "Jagnje iz pečice, priloga po izbiri",
-        "detail": "",
-        "price": "9,90 €",
-        "tags": []
-      },
-      {
-        "main": "Ocvrti lignji, kuhan krompir s peteršiljevo kremo",
-        "detail": "",
-        "price": "9,90 €",
-        "tags": []
-      },
-      {
-        "main": "Piščanec tikka masala, riž",
+        "main": "Pečena puranja prsa v omaki svežih šampinjonov in sladke smetane, ajdova kaša",
         "detail": "",
         "price": "8,50 €",
         "tags": []
       },
       {
-        "main": "Zavitek iz treviškega radiča in skute, medeni premaz z oreščki, priloga",
+        "main": "Piščančje perutničke BBQ, priloga",
+        "detail": "",
+        "price": "7,90 €",
+        "tags": []
+      },
+      {
+        "main": "Ocvrti lignji, krompir po dalmatinsko",
+        "detail": "",
+        "price": "9,90 €",
+        "tags": []
+      },
+      {
+        "main": "Bosanski lonec",
+        "detail": "",
+        "price": "8,20 €",
+        "tags": []
+      },
+      {
+        "main": "Pečena tartufova polenta z žara na bučni kremi, omaka iz brie sira, drobljeni mandlji",
         "detail": "",
         "price": "7,50 €",
         "tags": []
