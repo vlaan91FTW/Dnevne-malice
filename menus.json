@@ -73,39 +73,49 @@
     "url": "https://www.gostilna-zvezda.si/",
     "menu": [
       {
-        "main": "Bučkina juha, Čevapčiči s prebrancem",
-        "detail": "+Solata in sladica",
-        "price": "10.00",
-        "tags": []
+        "main": "Kosilo",
+        "detail": "Fižolovka, Ljubljanski z pire krompirjem in špinačo + Solata in sladica",
+        "price": "10,00 €",
+        "tags": [
+          "mesno"
+        ]
       },
       {
-        "main": "Čevapčiči s prebrancem",
-        "detail": "+Solata ali sladica",
-        "price": "8.00",
-        "tags": []
+        "main": "Glavna jed",
+        "detail": "Ljubljanski z pire krompirjem in špinačo + Solata ali sladica",
+        "price": "8,00 €",
+        "tags": [
+          "mesno"
+        ]
       },
       {
-        "main": "Peresninki s piščancem in češnjevim paradižnikom",
-        "detail": "+Solata ali sladica",
-        "price": "8.00",
-        "tags": []
+        "main": "Malica 1",
+        "detail": "Žlikrofi z pršutom, rukolo in smetano + Solata ali sladica",
+        "price": "8,00 €",
+        "tags": [
+          "mesno"
+        ]
       },
       {
-        "main": "Kaneloni s hladno pašto",
-        "detail": "+Solata ali sladica",
-        "price": "8.00",
-        "tags": []
+        "main": "Malica 2",
+        "detail": "Piščančje nogice z đuveč rižem + Solata ali sladica",
+        "price": "8,00 €",
+        "tags": [
+          "mesno"
+        ]
       },
       {
-        "main": "Segedin golaž",
-        "detail": "+Solata ali sladica",
-        "price": "8.00",
-        "tags": []
+        "main": "Malica 3",
+        "detail": "Fižolovka s klobaso + Solata ali sladica",
+        "price": "8,00 €",
+        "tags": [
+          "mesno"
+        ]
       },
       {
-        "main": "Pica Meso,4-siri,Jurčki in panceta",
-        "detail": "+Solata ali sladica",
-        "price": "8.00",
+        "main": "Pice",
+        "detail": "Pica Pikantna, Jurček panceta, Mešane gobe + Solata ali sladica",
+        "price": "8,00 €",
         "tags": []
       }
     ]
@@ -257,45 +267,45 @@
     "url": "https://www.restavracija-vrtnica.si/",
     "menu": [
       {
-        "main": "Goveja juha ali juha iz rdečega zelja z jabolkom in cimetom Piščančje bedro iz pečice s premazom soje, gorčice in mletih arašidov, pražen krompir Solata.",
+        "main": "Goveja juha ali kremna porova juha s krompirjem Gratinirane testenine, bolonjska omaka, parmezan Solata.",
         "detail": "",
         "price": "9,40 €",
         "tags": []
       },
       {
-        "main": "Zelenjavni krožnik: pražen krompir, đuveč, ocvrte bučke",
+        "main": "Zelenjavni krožnik: riž z zvezdastim janežem, korenček na maslu, kuhan brokoli z bučnim oljem",
         "detail": "",
         "price": "5,90 €",
         "tags": []
       },
       {
-        "main": "Gurmanska pleskavica, đuveč riž",
+        "main": "Ljubljanski zrezek, cole slaw solata",
         "detail": "",
-        "price": "8,20 €",
+        "price": "8,50 €",
         "tags": []
       },
       {
-        "main": "Svinjski kare v čebulni omaki z belim vinom, priloga",
+        "main": "Mariniran piščančji file z gorčico in ingverjem z žara, maslen riž z zvezdastim janežem",
         "detail": "",
-        "price": "8,20 €",
+        "price": "7,90 €",
         "tags": []
       },
       {
-        "main": "File brancina z žara, fregola z jurčkovimi kockami",
+        "main": "Ocvrte sveže sardele, okisan krompir z gorčičnimi semeni",
         "detail": "",
-        "price": "13,00 €",
+        "price": "7,90 €",
         "tags": []
       },
       {
-        "main": "Vampi po tržaško, rumena polenta",
+        "main": "Jagenjčkova enolončnica z zelenjavo in sirovimi tortelini",
         "detail": "",
-        "price": "6,50 €",
+        "price": "8,50 €",
         "tags": []
       },
       {
-        "main": "Kremna ječmenova rižota z bučo, mousse iz rikote in bučnega olja, bučna semena, mariniran svež janež",
+        "main": "Nadevane bučke z lečo in svežimi šampinjoni, korenčkov pire, jogurtova omaka z limono",
         "detail": "",
-        "price": "8,20 €",
+        "price": "7,50 €",
         "tags": []
       }
     ]
