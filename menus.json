@@ -55,13 +55,13 @@
     "menu": [
       {
         "main": "Kosilo",
-        "detail": "Brokoli juha / Rebrca z krompirjem in zelenjavo / Solata in sladica",
+        "detail": "Fižolova mineštra / Štefani pečenka v lastnem soku z pirejem in masleno zelenjavo / Solata in sladica",
         "price": "",
         "tags": []
       },
       {
         "main": "Malica",
-        "detail": "Špageti s paradižnikovo omako in mocarelo bufalo / Solata ali sladica",
+        "detail": "Zelenjavna lazanja / Solata ali sladica",
         "price": "",
         "tags": []
       }
@@ -73,49 +73,39 @@
     "url": "https://www.gostilna-zvezda.si/",
     "menu": [
       {
-        "main": "Kosilo",
-        "detail": "Fižolovka, Ljubljanski z pire krompirjem in špinačo + Solata in sladica",
-        "price": "10,00 €",
-        "tags": [
-          "mesno"
-        ]
+        "main": "Fižolovka,Ljubljanski z pire krompirjem in špinačo",
+        "detail": "+Solata in sladica",
+        "price": "10.00",
+        "tags": []
       },
       {
-        "main": "Glavna jed",
-        "detail": "Ljubljanski z pire krompirjem in špinačo + Solata ali sladica",
-        "price": "8,00 €",
-        "tags": [
-          "mesno"
-        ]
+        "main": "Ljubljanski z pire krompirjem in špinačo",
+        "detail": "+Solata ali sladica",
+        "price": "8.00",
+        "tags": []
       },
       {
-        "main": "Malica 1",
-        "detail": "Žlikrofi z pršutom, rukolo in smetano + Solata ali sladica",
-        "price": "8,00 €",
-        "tags": [
-          "mesno"
-        ]
+        "main": "Žlikrofi z pršutom,rukolo in smetano",
+        "detail": "+Solata ali sladica",
+        "price": "8.00",
+        "tags": []
       },
       {
-        "main": "Malica 2",
-        "detail": "Piščančje nogice z đuveč rižem + Solata ali sladica",
-        "price": "8,00 €",
-        "tags": [
-          "mesno"
-        ]
+        "main": "Piščančje nogice z đuveč rižem",
+        "detail": "+Solata ali sladica",
+        "price": "8.00",
+        "tags": []
       },
       {
-        "main": "Malica 3",
-        "detail": "Fižolovka s klobaso + Solata ali sladica",
-        "price": "8,00 €",
-        "tags": [
-          "mesno"
-        ]
+        "main": "Fižolovka s klobaso",
+        "detail": "+Solata ali sladica",
+        "price": "8.00",
+        "tags": []
       },
       {
-        "main": "Pice",
-        "detail": "Pica Pikantna, Jurček panceta, Mešane gobe + Solata ali sladica",
-        "price": "8,00 €",
+        "main": "Pica ne 3 bolniške pa dela....hvala",
+        "detail": "+Solata ali sladica",
+        "price": "8.00",
         "tags": []
       }
     ]
@@ -126,38 +116,32 @@
     "url": "https://edarestavracija.si/kosila-malice",
     "menu": [
       {
-        "main": "Goveja juha",
-        "detail": "Zuppa di manzo",
-        "price": "2.00 €",
+        "main": "Kremna gobova juha",
+        "detail": "Zuppa cremosa di funghi",
+        "price": "4.00 €",
         "tags": []
       },
       {
-        "main": "Pasulj, klobasa",
-        "detail": "Fagioli, salsiccia",
+        "main": "Pečena cvetača nadevana z bulgurjem in čičeriko, preliv",
+        "detail": "Cavolfiore arrosto ripieno di bulgur e ceci, condimento",
         "price": "7.50 €",
         "tags": []
       },
       {
-        "main": "Špinačna lazanja z mocarelo in sirovim prelivom",
-        "detail": "Lasagna agli spinaci con mozzarella e formaggio grattugiato",
-        "price": "7.50 €",
-        "tags": []
-      },
-      {
-        "main": "Ocvrte sardele z blitvo in krompirjem",
-        "detail": "Sardine fritte con bietole e patate",
+        "main": "Kaneloni šunka in sir, francoska solata",
+        "detail": "Cannelloni al prosciutto e formaggio, insalata russa",
         "price": "8.00 €",
         "tags": []
       },
       {
-        "main": "Tortilja s piščancem in zelenjavo, dollar krompir",
-        "detail": "Tortilla con pollo e verdure, patate",
+        "main": "Goveji trakci s papriko, sojinimi kalčki, pire krompir",
+        "detail": "Striscioline di manzo con peperoni, germogli di soia e purè di patate",
         "price": "8.50 €",
         "tags": []
       },
       {
-        "main": "Fit krožnik (puran na žaru, riž, zelenjava)",
-        "detail": "Piatto Fit (tacchino alla griglia, riso, verdure)",
+        "main": "Fit krožnik",
+        "detail": "Piatto Fit (tacchino alla griglia, riso e verdure)",
         "price": "8.50 €",
         "tags": []
       },
@@ -175,25 +159,25 @@
     "url": "https://pojedina.com/r/nova-gorica-interspar/",
     "menu": [
       {
-        "main": "Piščančji zrezek, sirova omaka, zdrobovi ocvrtki",
+        "main": "Fuži, tartufna omaka s popečenim pršutom, riban sir",
         "detail": "",
         "price": "8,76 €",
         "tags": []
       },
       {
-        "main": "Hrustljavo ocvrt file lososa, domača krompirjeva solata",
+        "main": "Puranje prsi, naravna omaka, ajdova kaša, kuhana zelenjava",
         "detail": "",
         "price": "8,76 €",
         "tags": []
       },
       {
-        "main": "Jota s klobaso, 120 g kruha",
+        "main": "Ričet s klobaso, 120 g kruha",
         "detail": "",
         "price": "8,76 €",
         "tags": []
       },
       {
-        "main": "Kvinojini cmočki z rjavim fižolom, paradižnikova omaka, krompirjev pire",
+        "main": "Bučkin narastek s feto in skuto, grška jogurtova omaka",
         "detail": "",
         "price": "8,76 €",
         "tags": []
@@ -242,19 +226,19 @@
     "url": "https://hotelsabotin.com/posebne-ponudbe/malice-in-kosila-sa/",
     "menu": [
       {
-        "main": "Goveja juha",
-        "detail": "Čufti s pirejem in s špinačo, Solata",
+        "main": "Bučna juha",
+        "detail": "Sv. zrezek v poprovi omaki z gratiniranim krompirjem in mešano zelenjavo, Solata",
         "price": "",
         "tags": []
       },
       {
-        "main": "Solata z govejimi trakci in jajcem",
-        "detail": "Sladica",
+        "main": "Testenine po amatriško",
+        "detail": "Solata",
         "price": "",
         "tags": []
       },
       {
-        "main": "Njoki z gorgonzolo",
+        "main": "Ocvrt sir s prilogo",
         "detail": "Solata",
         "price": "",
         "tags": []
@@ -297,7 +281,7 @@
         "tags": []
       },
       {
-        "main": "Jagenjčkova enolončnica z zelenjavo in sirovimi tortelini",
+        "main": "Telečja enolončnica z zelenjavo in sirovimi tortelini",
         "detail": "",
         "price": "8,50 €",
         "tags": []
