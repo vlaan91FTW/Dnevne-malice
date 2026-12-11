@@ -73,39 +73,9 @@
     "url": "https://www.gostilna-zvezda.si/",
     "menu": [
       {
-        "main": "Špargljeva juha,Ocvrt oslič s krompirjem",
-        "detail": "+Solata in sladica",
-        "price": "10.00",
-        "tags": []
-      },
-      {
-        "main": "Ocvrt oslič s krompirjem",
-        "detail": "+Solata ali sladica",
-        "price": "8.00",
-        "tags": []
-      },
-      {
-        "main": "Špageti karbonara",
-        "detail": "+Solata ali sladica",
-        "price": "8.00",
-        "tags": []
-      },
-      {
-        "main": "Puran na žaru z zelenjavo",
-        "detail": "+Solata ali sladica",
-        "price": "8.00",
-        "tags": []
-      },
-      {
-        "main": "Njoki z govejim golažem",
-        "detail": "+Solata ali sladica",
-        "price": "8.00",
-        "tags": []
-      },
-      {
-        "main": "Pica Siciljana,Kraška,Jurček in panceta",
-        "detail": "+Solata ali sladica",
-        "price": "8.00",
+        "main": "Meni za dan petek ni objavljen",
+        "detail": "Preverite kasneje",
+        "price": "",
         "tags": []
       }
     ]
@@ -159,63 +129,9 @@
     "url": "https://pojedina.com/r/nova-gorica-interspar/",
     "menu": [
       {
-        "main": "Fuži, tartufna omaka s popečenim pršutom, riban sir",
-        "detail": "",
-        "price": "8,76 €",
-        "tags": []
-      },
-      {
-        "main": "Puranje prsi, naravna omaka, ajdova kaša, kuhana zelenjava",
-        "detail": "",
-        "price": "8,76 €",
-        "tags": []
-      },
-      {
-        "main": "Ričet s klobaso, 120 g kruha",
-        "detail": "",
-        "price": "8,76 €",
-        "tags": []
-      },
-      {
-        "main": "Bučkin narastek s feto in skuto, grška jogurtova omaka",
-        "detail": "",
-        "price": "8,76 €",
-        "tags": []
-      },
-      {
-        "main": "Piščančji medaljoni, priloga",
-        "detail": "",
-        "price": "8,76 €",
-        "tags": []
-      },
-      {
-        "main": "Ocvrt sir, dollar chips, tatarska omaka",
-        "detail": "",
-        "price": "8,76 €",
-        "tags": []
-      },
-      {
-        "main": "Puranji zrezek na žaru, priloga",
-        "detail": "",
-        "price": "8,76 €",
-        "tags": []
-      },
-      {
-        "main": "Solata iz solatnega bara, 400 g, (tunina)",
-        "detail": "",
-        "price": "8,76 €",
-        "tags": []
-      },
-      {
-        "main": "Dunajski zrezek (piščančji), pomfrit",
-        "detail": "",
-        "price": "8,76 €",
-        "tags": []
-      },
-      {
-        "main": "Postrv file, zelenjava z žara",
-        "detail": "",
-        "price": "8,76 €",
+        "main": "Meni za dan petek ni objavljen",
+        "detail": "Preverite kasneje",
+        "price": "",
         "tags": []
       }
     ]
@@ -226,20 +142,8 @@
     "url": "https://hotelsabotin.com/posebne-ponudbe/malice-in-kosila-sa/",
     "menu": [
       {
-        "main": "Krompirjeva juha",
-        "detail": "Ribji brodet z mehko polento, Solata",
-        "price": "",
-        "tags": []
-      },
-      {
-        "main": "Riž z gobami in panceto",
-        "detail": "Solata",
-        "price": "",
-        "tags": []
-      },
-      {
-        "main": "Zelenjavna zloženka",
-        "detail": "Solata",
+        "main": "Meni za dan petek ni objavljen",
+        "detail": "Preverite kasneje",
         "price": "",
         "tags": []
       }
@@ -251,45 +155,45 @@
     "url": "https://www.restavracija-vrtnica.si/",
     "menu": [
       {
-        "main": "Goveja juha ali juha iz mešanih gob s suhim timijanom Svinjski kare, obložen z edamcem, svežim pomidorom in baziličnim pestom, maslen krompir s svežim peteršiljem Solata.",
+        "main": "Goveja juha ali blitvina juha s krompirjem Pečen svinjski vrat v naravni omaki, riž s suhim timijanom Solata.",
         "detail": "",
         "price": "9,40 €",
         "tags": []
       },
       {
-        "main": "Zelenjavni krožnik: maslen krompir s svežim peteršiljem, kremna špinača, zelenjavni polpet",
+        "main": "Zelenjavni krožnik: riž s suhim timijanom, kremna špinača, kuhana mešana zelenjava z olivnim oljem",
         "detail": "",
         "price": "5,90 €",
         "tags": []
       },
       {
-        "main": "Pečena puranja prsa v omaki svežih šampinjonov in sladke smetane, ajdova kaša",
-        "detail": "",
-        "price": "8,50 €",
-        "tags": []
-      },
-      {
-        "main": "Piščančje perutničke BBQ, priloga",
+        "main": "Mariniran piščančji file po grško z žara, priloga po izbiri",
         "detail": "",
         "price": "7,90 €",
         "tags": []
       },
       {
-        "main": "Ocvrti lignji, krompir po dalmatinsko",
-        "detail": "",
-        "price": "9,90 €",
-        "tags": []
-      },
-      {
-        "main": "Bosanski lonec",
+        "main": "Domače pečenice s kislim zeljem",
         "detail": "",
         "price": "8,20 €",
         "tags": []
       },
       {
-        "main": "Pečena tartufova polenta z žara na bučni kremi, omaka iz brie sira, drobljeni mandlji",
+        "main": "Ocvrti lignji, maslen krompir s peteršiljevo kremo",
         "detail": "",
-        "price": "7,50 €",
+        "price": "9,90 €",
+        "tags": []
+      },
+      {
+        "main": "Divjačinski golaž s pečeno rumeno polento z žara",
+        "detail": "",
+        "price": "8,50 €",
+        "tags": []
+      },
+      {
+        "main": "Spomladanski zavitki, sladko-kisla omaka, cole slaw solata",
+        "detail": "",
+        "price": "7,70 €",
         "tags": []
       }
     ]
