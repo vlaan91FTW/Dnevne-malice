@@ -87,39 +87,35 @@
     "menu": [
       {
         "main": "Obara",
-        "detail": "Stufato",
-        "price": "4.00 €",
-        "tags": []
+        "detail": "",
+        "price": "4,00 €",
+        "tags": [
+          "mesno"
+        ]
       },
       {
         "main": "Špinačni rezanci z bazilikino omako, pestom in paradižnikom",
-        "detail": "Spaghetti di spinaci con salsa al basilico, pesto e pomodori",
-        "price": "7.50 €",
-        "tags": []
+        "detail": "",
+        "price": "7,50 €",
+        "tags": [
+          "vegetarijansko"
+        ]
       },
       {
-        "main": "Pečena svinjska rebra, pečen krompir, dušeno zelje",
-        "detail": "Costine di maiale arrosto, patate al forno, cavolo stufato",
-        "price": "8.50 €",
-        "tags": []
+        "main": "Pečena svinjska rebra",
+        "detail": "pečen krompir, dušeno zelje",
+        "price": "8,50 €",
+        "tags": [
+          "mesno"
+        ]
       },
       {
-        "main": "Pad thai z gamberi, zelenjavo, arašidi in limeto",
-        "detail": "Pad Thai con gamberi, verdure, arachidi e lime",
-        "price": "9.00 €",
-        "tags": []
-      },
-      {
-        "main": "Fit krožnik",
-        "detail": "Piatto Fit (tacchino alla griglia, riso e verdure)",
-        "price": "8.50 €",
-        "tags": []
-      },
-      {
-        "main": "Dnevna sladica",
-        "detail": "Dolce del giorno",
-        "price": "2.50 €",
-        "tags": []
+        "main": "Pad thai z gamberi, zelenjavo, arašidi",
+        "detail": "",
+        "price": "",
+        "tags": [
+          "morski sadeži"
+        ]
       }
     ]
   },
