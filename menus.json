@@ -55,13 +55,13 @@
     "menu": [
       {
         "main": "Kosilo",
-        "detail": "Porova juha / File brancina z peteršiljevim krompirjem / Solata in sladica",
+        "detail": "Gobova juha / Piščančja bedra s krompirjem in zelenjavo iz pečice / Solata in sladica",
         "price": "",
         "tags": []
       },
       {
         "main": "Malica",
-        "detail": "Testenine s piščancem in šampinjoni / Solata ali sladica",
+        "detail": "Ravioli s kurkumo in panceto / Solata ali sladica",
         "price": "",
         "tags": []
       }
@@ -73,9 +73,39 @@
     "url": "https://www.gostilna-zvezda.si/",
     "menu": [
       {
-        "main": "Meni za dan petek ni objavljen",
-        "detail": "Preverite kasneje",
-        "price": "",
+        "main": "Goveja juha,Svinjski vrat po kraško s kiflčki",
+        "detail": "+Solata in sladica",
+        "price": "10.00",
+        "tags": []
+      },
+      {
+        "main": "Svinjski vrat po kraško s kiflčki",
+        "detail": "+Solata ali sladica",
+        "price": "8.00",
+        "tags": []
+      },
+      {
+        "main": "Njoki z bolonjsko",
+        "detail": "+Solata ali sladica",
+        "price": "8.00",
+        "tags": []
+      },
+      {
+        "main": "Dunajski s francosko",
+        "detail": "+Solata ali sladica",
+        "price": "8.00",
+        "tags": []
+      },
+      {
+        "main": "Pasulj s klobaso",
+        "detail": "+Solata ali sladica",
+        "price": "8.00",
+        "tags": []
+      },
+      {
+        "main": "Pice Kmečka,Zelenjavna,Jurček in panceta",
+        "detail": "+Solata ali sladica",
+        "price": "8.00",
         "tags": []
       }
     ]
@@ -86,36 +116,46 @@
     "url": "https://edarestavracija.si/kosila-malice",
     "menu": [
       {
-        "main": "Obara",
-        "detail": "",
-        "price": "4,00 €",
-        "tags": [
-          "mesno"
-        ]
+        "main": "Ječmenka",
+        "detail": "Minestra di orzo",
+        "price": "4.00 €",
+        "tags": []
       },
       {
-        "main": "Špinačni rezanci z bazilikino omako, pestom in paradižnikom",
-        "detail": "",
-        "price": "7,50 €",
-        "tags": [
-          "vegetarijansko"
-        ]
+        "main": "Vampi, polenta",
+        "detail": "Trippa, polenta",
+        "price": "7.50 €",
+        "tags": []
       },
       {
-        "main": "Pečena svinjska rebra",
-        "detail": "pečen krompir, dušeno zelje",
-        "price": "8,50 €",
-        "tags": [
-          "mesno"
-        ]
+        "main": "Ajdova kaša z zelenjavo, pečenim mladim sirom",
+        "detail": "Grano saraceno con verdure e formaggio fresco arrosto",
+        "price": "7.50 €",
+        "tags": []
       },
       {
-        "main": "Pad thai z gamberi",
-        "detail": "zelenjava, arašidi",
-        "price": "",
-        "tags": [
-          "morski sadeži"
-        ]
+        "main": "Svinjski medaljoni v naravni omaki, pečen krompir, špinača",
+        "detail": "Medaglioni di maiale in salsa naturale, patate arrosto, spinaci",
+        "price": "8.00 €",
+        "tags": []
+      },
+      {
+        "main": "Ocvrt file osliča, domača krompirjeva solata",
+        "detail": "Filetto di nasello fritto, insalata di patate fatta in casa",
+        "price": "8.00 €",
+        "tags": []
+      },
+      {
+        "main": "Fit krožnik (puran na žaru, riž, zelenjava)",
+        "detail": "Piatto Fit (tacchino alla griglia, riso, verdure)",
+        "price": "8.50 €",
+        "tags": []
+      },
+      {
+        "main": "Dnevna sladica",
+        "detail": "Dolce del giorno",
+        "price": "2.50 €",
+        "tags": []
       }
     ]
   },
@@ -125,9 +165,63 @@
     "url": "https://pojedina.com/r/nova-gorica-interspar/",
     "menu": [
       {
-        "main": "Meni za dan petek ni objavljen",
-        "detail": "Preverite kasneje",
-        "price": "",
+        "main": "Njoki, omaka s šunko in gorgonzolo, riban sir",
+        "detail": "",
+        "price": "8,76 €",
+        "tags": []
+      },
+      {
+        "main": "Tris ocvrtega mesa, pražen krompir",
+        "detail": "",
+        "price": "8,76 €",
+        "tags": []
+      },
+      {
+        "main": "Pašta fižol s klobaso, 120 g kruha",
+        "detail": "",
+        "price": "8,76 €",
+        "tags": []
+      },
+      {
+        "main": "Bučkin zavitek na pirini rižoti",
+        "detail": "",
+        "price": "8,76 €",
+        "tags": []
+      },
+      {
+        "main": "Piščančji medaljoni, priloga",
+        "detail": "",
+        "price": "8,76 €",
+        "tags": []
+      },
+      {
+        "main": "Ocvrt sir, dollar chips, tatarska omaka",
+        "detail": "",
+        "price": "8,76 €",
+        "tags": []
+      },
+      {
+        "main": "Puranji zrezek na žaru, priloga",
+        "detail": "",
+        "price": "8,76 €",
+        "tags": []
+      },
+      {
+        "main": "Solata iz solatnega bara, 400 g, (tunina)",
+        "detail": "",
+        "price": "8,76 €",
+        "tags": []
+      },
+      {
+        "main": "Dunajski zrezek (piščančji), pomfrit",
+        "detail": "",
+        "price": "8,76 €",
+        "tags": []
+      },
+      {
+        "main": "Postrv file, zelenjava z žara",
+        "detail": "",
+        "price": "8,76 €",
         "tags": []
       }
     ]
@@ -138,8 +232,20 @@
     "url": "https://hotelsabotin.com/posebne-ponudbe/malice-in-kosila-sa/",
     "menu": [
       {
-        "main": "Meni za dan petek ni objavljen",
-        "detail": "Preverite kasneje",
+        "main": "Goveja juha",
+        "detail": "Svinjski zrezek v omaki, pražen krompir, dušena kisla repa, Solata",
+        "price": "",
+        "tags": []
+      },
+      {
+        "main": "Ravioli s porom in gamberi",
+        "detail": "Solata",
+        "price": "",
+        "tags": []
+      },
+      {
+        "main": "Vege burger",
+        "detail": "Solata",
         "price": "",
         "tags": []
       }
@@ -151,45 +257,45 @@
     "url": "https://www.restavracija-vrtnica.si/",
     "menu": [
       {
-        "main": "Goveja juha ali blitvina juha s krompirjem Pečen svinjski vrat v naravni omaki, riž s suhim timijanom Solata.",
+        "main": "Goveja juha ali zelenjavna juha z ajdovo kašo in zelišči Piščančji file v gobovi omaki, maslen riž Solata.",
         "detail": "",
         "price": "9,40 €",
         "tags": []
       },
       {
-        "main": "Zelenjavni krožnik: riž s suhim timijanom, kremna špinača, kuhana mešana zelenjava z olivnim oljem",
+        "main": "Zelenjavni krožnik: maslen riž, pariški korenček s svežim peteršiljem, kuhan rumen stročji fižol po tržaško",
         "detail": "",
         "price": "5,90 €",
         "tags": []
       },
       {
-        "main": "Mariniran piščančji file po grško z žara, priloga po izbiri",
-        "detail": "",
-        "price": "7,90 €",
-        "tags": []
-      },
-      {
-        "main": "Domače pečenice s kislim zeljem",
-        "detail": "",
-        "price": "8,20 €",
-        "tags": []
-      },
-      {
-        "main": "Ocvrti lignji, maslen krompir s peteršiljevo kremo",
-        "detail": "",
-        "price": "9,90 €",
-        "tags": []
-      },
-      {
-        "main": "Divjačinski golaž s pečeno rumeno polento z žara",
+        "main": "Dušeno goveje pleče v omaki suhih sliv, priloga po izbiri",
         "detail": "",
         "price": "8,50 €",
         "tags": []
       },
       {
-        "main": "Spomladanski zavitki, sladko-kisla omaka, cole slaw solata",
+        "main": "Odojek iz pečice z domačim krompirjem",
         "detail": "",
-        "price": "7,70 €",
+        "price": "9,90 €",
+        "tags": []
+      },
+      {
+        "main": "Pad thai z gamberi",
+        "detail": "",
+        "price": "8,50 €",
+        "tags": []
+      },
+      {
+        "main": "Pasulj s klobaso ali hrenovko",
+        "detail": "",
+        "price": "6,50 €",
+        "tags": []
+      },
+      {
+        "main": "Sirovi štruklji, jurčkova omaka, ribana dimljena rikota",
+        "detail": "",
+        "price": "8,20 €",
         "tags": []
       }
     ]
