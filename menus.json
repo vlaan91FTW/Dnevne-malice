@@ -55,13 +55,13 @@
     "menu": [
       {
         "main": "Kosilo",
-        "detail": "Gobova juha / Piščančja bedra s krompirjem in zelenjavo iz pečice / Solata in sladica",
+        "detail": "Bučkina juha / Svinjska pečenka z pirejem iz zelene / Solata in sladica",
         "price": "",
         "tags": []
       },
       {
         "main": "Malica",
-        "detail": "Ravioli s kurkumo in panceto / Solata ali sladica",
+        "detail": "Špageti z bolonjsko omako / Solata ali sladica",
         "price": "",
         "tags": []
       }
@@ -73,37 +73,37 @@
     "url": "https://www.gostilna-zvezda.si/",
     "menu": [
       {
-        "main": "Goveja juha,Svinjski vrat po kraško s kiflčki",
+        "main": "Gobova juha,Kmečki krožnik(sv.rebra,klobasa) z zeljem in praženim krompirjem",
         "detail": "+Solata in sladica",
         "price": "10.00",
         "tags": []
       },
       {
-        "main": "Svinjski vrat po kraško s kiflčki",
+        "main": "Kmečki krožnik(sv.rebra,klobasa) z zeljem in praženim krompirjem",
         "detail": "+Solata ali sladica",
         "price": "8.00",
         "tags": []
       },
       {
-        "main": "Njoki z bolonjsko",
+        "main": "Rezanci z morskimi sadeži in šparglji",
         "detail": "+Solata ali sladica",
         "price": "8.00",
         "tags": []
       },
       {
-        "main": "Dunajski s francosko",
+        "main": "Kaneloni s pomfrijem",
         "detail": "+Solata ali sladica",
         "price": "8.00",
         "tags": []
       },
       {
-        "main": "Pasulj s klobaso",
+        "main": "Vampi s polento",
         "detail": "+Solata ali sladica",
         "price": "8.00",
         "tags": []
       },
       {
-        "main": "Pice Kmečka,Zelenjavna,Jurček in panceta",
+        "main": "Pica Meso,4-siri,Jurčki in panceta",
         "detail": "+Solata ali sladica",
         "price": "8.00",
         "tags": []
@@ -116,38 +116,32 @@
     "url": "https://edarestavracija.si/kosila-malice",
     "menu": [
       {
-        "main": "Ječmenka",
-        "detail": "Minestra di orzo",
-        "price": "4.00 €",
+        "main": "Goveja juha",
+        "detail": "Zuppa di manzo",
+        "price": "2.00 €",
         "tags": []
       },
       {
-        "main": "Vampi, polenta",
-        "detail": "Trippa, polenta",
+        "main": "Vegi pinsa z mocarelo, češnjevcem, rukolo, zelenjavo in pestom",
+        "detail": "Pinsa vegetariana con mozzarella, pomodorini, rucola, verdure e pesto",
         "price": "7.50 €",
         "tags": []
       },
       {
-        "main": "Ajdova kaša z zelenjavo, pečenim mladim sirom",
-        "detail": "Grano saraceno con verdure e formaggio fresco arrosto",
-        "price": "7.50 €",
-        "tags": []
-      },
-      {
-        "main": "Svinjski medaljoni v naravni omaki, pečen krompir, špinača",
-        "detail": "Medaglioni di maiale in salsa naturale, patate arrosto, spinaci",
+        "main": "Pečenica s praženim krompirjem in dušeno kislo repo",
+        "detail": "Salciccia con patate e rape sottaceto stufate",
         "price": "8.00 €",
         "tags": []
       },
       {
-        "main": "Ocvrt file osliča, domača krompirjeva solata",
-        "detail": "Filetto di nasello fritto, insalata di patate fatta in casa",
-        "price": "8.00 €",
+        "main": "Piščanec gong bao z zelenjavo, dušeni riž",
+        "detail": "Gong bao di pollo con verdure e riso al vapore",
+        "price": "8.50 €",
         "tags": []
       },
       {
-        "main": "Fit krožnik (puran na žaru, riž, zelenjava)",
-        "detail": "Piatto Fit (tacchino alla griglia, riso, verdure)",
+        "main": "Fit krožnik",
+        "detail": "Piatto Fit (tacchino alla griglia, riso e verdure)",
         "price": "8.50 €",
         "tags": []
       },
@@ -165,25 +159,25 @@
     "url": "https://pojedina.com/r/nova-gorica-interspar/",
     "menu": [
       {
-        "main": "Njoki, omaka s šunko in gorgonzolo, riban sir",
+        "main": "Sesekljana pečenka, vrtnarska omaka, jasminov riž",
         "detail": "",
         "price": "8,76 €",
         "tags": []
       },
       {
-        "main": "Tris ocvrtega mesa, pražen krompir",
+        "main": "Ocvrt piščančji mini file, zelenjava iz pečice “brimi”",
         "detail": "",
         "price": "8,76 €",
         "tags": []
       },
       {
-        "main": "Pašta fižol s klobaso, 120 g kruha",
+        "main": "Vampi po tržaško, 120 g kruha",
         "detail": "",
         "price": "8,76 €",
         "tags": []
       },
       {
-        "main": "Bučkin zavitek na pirini rižoti",
+        "main": "Vegetarijanski haše s šampinjoni, polenta z lanenimi semeni",
         "detail": "",
         "price": "8,76 €",
         "tags": []
@@ -232,19 +226,19 @@
     "url": "https://hotelsabotin.com/posebne-ponudbe/malice-in-kosila-sa/",
     "menu": [
       {
-        "main": "Goveja juha",
-        "detail": "Svinjski zrezek v omaki, pražen krompir, dušena kisla repa, Solata",
+        "main": "Kremna cvetačna juha",
+        "detail": "Štefani pečenka, krompirjev pire, korenje na maslu, Solata",
         "price": "",
         "tags": []
       },
       {
-        "main": "Ravioli s porom in gamberi",
+        "main": "Riževi rezanci z zelenjavo in govejimi trakci",
         "detail": "Solata",
         "price": "",
         "tags": []
       },
       {
-        "main": "Vege burger",
+        "main": "Mariniran sir na žaru s prilogo",
         "detail": "Solata",
         "price": "",
         "tags": []
@@ -257,45 +251,45 @@
     "url": "https://www.restavracija-vrtnica.si/",
     "menu": [
       {
-        "main": "Goveja juha ali zelenjavna juha z ajdovo kašo in zelišči Piščančji file v gobovi omaki, maslen riž Solata.",
+        "main": "Goveja juha ali kolerabina kremna juha z rižem Sesekljana pečenka, pražen krompir, paradižnikova omaka Solata.",
         "detail": "",
         "price": "9,40 €",
         "tags": []
       },
       {
-        "main": "Zelenjavni krožnik: maslen riž, pariški korenček s svežim peteršiljem, kuhan rumen stročji fižol po tržaško",
+        "main": "Zelenjavni krožnik: pražen krompir, dušen grah s suhim koprom, korenčkovi polpeti",
         "detail": "",
         "price": "5,90 €",
         "tags": []
       },
       {
-        "main": "Dušeno goveje pleče v omaki suhih sliv, priloga po izbiri",
+        "main": "Puranji file v omaki polnozrnate gorčice, kus kus",
         "detail": "",
-        "price": "8,50 €",
+        "price": "7,90 €",
         "tags": []
       },
       {
-        "main": "Odojek iz pečice z domačim krompirjem",
+        "main": "Teletina izpod peke, riž s šparglji",
         "detail": "",
         "price": "9,90 €",
         "tags": []
       },
       {
-        "main": "Pad thai z gamberi",
+        "main": "Mešan ribji krožnik, blitva s krompirjem (1x file brancina, lignji z žara, 2x gamber z žara)",
         "detail": "",
-        "price": "8,50 €",
+        "price": "13,00 €",
         "tags": []
       },
       {
-        "main": "Pasulj s klobaso ali hrenovko",
+        "main": "Vampi po tržaško, rumena polenta",
         "detail": "",
         "price": "6,50 €",
         "tags": []
       },
       {
-        "main": "Sirovi štruklji, jurčkova omaka, ribana dimljena rikota",
+        "main": "Polentina pizza z zelenjavo s svežimi šampinjoni, priloga po izbiri",
         "detail": "",
-        "price": "8,20 €",
+        "price": "7,50 €",
         "tags": []
       }
     ]
