@@ -54,14 +54,8 @@
     "url": "https://prihrastu.si/dnevna-kosila",
     "menu": [
       {
-        "main": "Kosilo",
-        "detail": "Fižolova juha / Polnjena pleskavica z džuveč rižem / Solata in sladica",
-        "price": "",
-        "tags": []
-      },
-      {
-        "main": "Malica",
-        "detail": "Tortelini z gorgonzolo / Solata ali sladica",
+        "main": "Meni za dan sreda ni objavljen",
+        "detail": "Preverite kasneje",
         "price": "",
         "tags": []
       }
@@ -73,39 +67,9 @@
     "url": "https://www.gostilna-zvezda.si/",
     "menu": [
       {
-        "main": "Goveja juha,Svinjska ribica po tržaško s praženim krompirjem",
-        "detail": "+Solata in sladica",
-        "price": "10.00",
-        "tags": []
-      },
-      {
-        "main": "Svinjska ribica po tržaško s praženim krompirjem",
-        "detail": "+Solata ali sladica",
-        "price": "8.00",
-        "tags": []
-      },
-      {
-        "main": "Njoki z bolonjsko",
-        "detail": "+Solata ali sladica",
-        "price": "8.00",
-        "tags": []
-      },
-      {
-        "main": "Dunajski s francosko",
-        "detail": "+Solata ali sladica",
-        "price": "8.00",
-        "tags": []
-      },
-      {
-        "main": "Segedin golaž",
-        "detail": "+Solata ali sladica",
-        "price": "8.00",
-        "tags": []
-      },
-      {
-        "main": "Pice Kmečka,Zelenjavna,Jurček in panceta",
-        "detail": "+Solata ali sladica",
-        "price": "8.00",
+        "main": "Meni za dan sreda ni objavljen",
+        "detail": "Preverite kasneje",
+        "price": "",
         "tags": []
       }
     ]
@@ -116,45 +80,9 @@
     "url": "https://edarestavracija.si/kosila-malice",
     "menu": [
       {
-        "main": "Zelenjavna mineštra",
-        "detail": "Minestra di verdure",
-        "price": "4.00 €",
-        "tags": []
-      },
-      {
-        "main": "Vampi, polenta",
-        "detail": "Trippa, polenta",
-        "price": "7.50 €",
-        "tags": []
-      },
-      {
-        "main": "Kremna rižota s treviškim radičem, tofujem in sušenim paradižnikom",
-        "detail": "Risotto cremoso con raddichio di Treviso, tofu e pomodori secchi",
-        "price": "7.50 €",
-        "tags": []
-      },
-      {
-        "main": "Ocvrte sardele, blitva krompir",
-        "detail": "Sardine fritte, bietole, patate",
-        "price": "8.00 €",
-        "tags": []
-      },
-      {
-        "main": "Svinjski medaljoni v naravni omaki, pire krompir, grah",
-        "detail": "Medaglioni di maiale in salsa naturale, purè di patate, piselli",
-        "price": "8.00 €",
-        "tags": []
-      },
-      {
-        "main": "Fit krožnik (puran na žaru, riž, zelenjava)",
-        "detail": "Piatto Fit (tacchino alla griglia, riso, verdure)",
-        "price": "8.50 €",
-        "tags": []
-      },
-      {
-        "main": "Dnevna sladica",
-        "detail": "Dolce del giorno",
-        "price": "2.50 €",
+        "main": "Meni za dan sreda ni objavljen",
+        "detail": "Preverite kasneje",
+        "price": "",
         "tags": []
       }
     ]
@@ -165,25 +93,25 @@
     "url": "https://pojedina.com/r/nova-gorica-interspar/",
     "menu": [
       {
-        "main": "Piščančje perutničke po pariško, džuveč riž",
+        "main": "Ocvrto nabodalo s šunko in sirom, zelenjava iz pečice “brimi”",
         "detail": "",
         "price": "8,76 €",
         "tags": []
       },
       {
-        "main": "Sarma, slan krompir",
+        "main": "Puranji zrezek, omaka iz štorovk, dušen riž",
         "detail": "",
         "price": "8,76 €",
         "tags": []
       },
       {
-        "main": "Vampi po tržaško, 120 g kruha",
+        "main": "Jota s klobaso, 120 g kruha",
         "detail": "",
         "price": "8,76 €",
         "tags": []
       },
       {
-        "main": "Vegetarijanska musaka (krompirjeva musaka s sojinim mesom), jogurtova omaka",
+        "main": "Sojin golaž, polenta z grahom",
         "detail": "",
         "price": "8,76 €",
         "tags": []
@@ -232,19 +160,19 @@
     "url": "https://hotelsabotin.com/posebne-ponudbe/malice-in-kosila-sa/",
     "menu": [
       {
-        "main": "Jota",
-        "detail": "Polnjena pleskavica, priloga, Solata",
+        "main": "Juha iz gomoljnic",
+        "detail": "Goveji zrezek v omaki, kruhova štruca, Solata",
         "price": "",
         "tags": []
       },
       {
-        "main": "Jota s pečenico",
-        "detail": "Sladica",
+        "main": "Bleki s klobaso in grahom",
+        "detail": "Solata",
         "price": "",
         "tags": []
       },
       {
-        "main": "Testenine s tartufato",
+        "main": "Frtalja z radičem in polivko",
         "detail": "Solata",
         "price": "",
         "tags": []
@@ -257,45 +185,9 @@
     "url": "https://www.restavracija-vrtnica.si/",
     "menu": [
       {
-        "main": "Goveja juha ali juha iz pečenega korenčka z ingverjem in kurkumo Dunajski zrezek, okisan krompir s porom in gorčico Solata.",
-        "detail": "",
-        "price": "9,40 €",
-        "tags": []
-      },
-      {
-        "main": "Zelenjavni krožnik: pekarski krompir, dušena repa, gratinirana cvetača",
-        "detail": "",
-        "price": "5,90 €",
-        "tags": []
-      },
-      {
-        "main": "Marinirani piščančji medaljoni z žara, pekarski krompir",
-        "detail": "",
-        "price": "7,90 €",
-        "tags": []
-      },
-      {
-        "main": "Pečena raca, mlinci, dušena repa",
-        "detail": "",
-        "price": "8,50 €",
-        "tags": []
-      },
-      {
-        "main": "Orada iz pečice, mediteranski krompir",
-        "detail": "",
-        "price": "13,00 €",
-        "tags": []
-      },
-      {
-        "main": "Pasulj s klobaso ali hrenovko",
-        "detail": "",
-        "price": "6,50 €",
-        "tags": []
-      },
-      {
-        "main": "Domača frtalja z radičem in zelišči, sveža solata",
-        "detail": "",
-        "price": "7,70 €",
+        "main": "Meni za dan sreda ni objavljen",
+        "detail": "Preverite kasneje",
+        "price": "",
         "tags": []
       }
     ]
