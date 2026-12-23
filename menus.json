@@ -54,8 +54,14 @@
     "url": "https://prihrastu.si/dnevna-kosila",
     "menu": [
       {
-        "main": "Meni za dan sreda ni objavljen",
-        "detail": "Preverite kasneje",
+        "main": "Kosilo",
+        "detail": "Šelinka / Rebra z krompirjem in zelenjavo v pečici / Solata in sladica",
+        "price": "",
+        "tags": []
+      },
+      {
+        "main": "Malica",
+        "detail": "Rižota z morskimi dobrotami / Solata ali sladica",
         "price": "",
         "tags": []
       }
@@ -67,9 +73,39 @@
     "url": "https://www.gostilna-zvezda.si/",
     "menu": [
       {
-        "main": "Meni za dan sreda ni objavljen",
-        "detail": "Preverite kasneje",
-        "price": "",
+        "main": "Grahova juha,Pleskavica s prebrancem",
+        "detail": "+Solata in sladica",
+        "price": "10.00",
+        "tags": []
+      },
+      {
+        "main": "Pleskavica s prebrancem",
+        "detail": "+Solata ali sladica",
+        "price": "8.00",
+        "tags": []
+      },
+      {
+        "main": "Rezanci s piščancem in porom",
+        "detail": "+Solata ali sladica",
+        "price": "8.00",
+        "tags": []
+      },
+      {
+        "main": "Kaneloni(šunka-sir) s hladno pašto",
+        "detail": "+Solata ali sladica",
+        "price": "8.00",
+        "tags": []
+      },
+      {
+        "main": "Čili con carne",
+        "detail": "+Solata ali sladica",
+        "price": "8.00",
+        "tags": []
+      },
+      {
+        "main": "ne",
+        "detail": "+Solata ali sladica",
+        "price": "8.00",
         "tags": []
       }
     ]
@@ -80,9 +116,39 @@
     "url": "https://edarestavracija.si/kosila-malice",
     "menu": [
       {
-        "main": "Meni za dan sreda ni objavljen",
-        "detail": "Preverite kasneje",
-        "price": "",
+        "main": "Goveja juha",
+        "detail": "Zuppa di manzo",
+        "price": "2.00 €",
+        "tags": []
+      },
+      {
+        "main": "Ocvrti gobovi kaneloni, ješprenova solata z zelenjavo",
+        "detail": "Cannelloni di funghi fritti, insalata di orzo con verdure",
+        "price": "7.50 €",
+        "tags": []
+      },
+      {
+        "main": "Tortilja z mletim mesom in zelenjavo, krompir, solata",
+        "detail": "Tortilla con carne macinata e verdure, patate, insalata",
+        "price": "8.50 €",
+        "tags": []
+      },
+      {
+        "main": "Losos na žaru, krompirjev gratin in zelenjava",
+        "detail": "Salmone alla griglia, gratin di patate e verdure",
+        "price": "10.00 €",
+        "tags": []
+      },
+      {
+        "main": "Fit krožnik",
+        "detail": "Piatto Fit (tacchino alla griglia, riso e verdure)",
+        "price": "8.50 €",
+        "tags": []
+      },
+      {
+        "main": "Dnevna sladica",
+        "detail": "Dolce del giorno",
+        "price": "2.50 €",
         "tags": []
       }
     ]
@@ -185,9 +251,45 @@
     "url": "https://www.restavracija-vrtnica.si/",
     "menu": [
       {
-        "main": "Meni za dan sreda ni objavljen",
-        "detail": "Preverite kasneje",
-        "price": "",
+        "main": "Goveja juha ali kremna krompirjeva juha z žafranom Svinjski kare obložen z mocarelo in hamburško slanino, ocvrti krompirjevi krhlji Solata.",
+        "detail": "",
+        "price": "9,40 €",
+        "tags": []
+      },
+      {
+        "main": "Zelenjavni krožnik: ocvrti krompirjevi krhlji, dušen grah, kuhan baby korenček",
+        "detail": "",
+        "price": "5,90 €",
+        "tags": []
+      },
+      {
+        "main": "File purana z žara, sicilijanska omaka, ajdova kaša z gobami",
+        "detail": "",
+        "price": "8,20 €",
+        "tags": []
+      },
+      {
+        "main": "Porketa v kruhu z zelenjavo, domača omaka iz zelišč in zelenjave",
+        "detail": "",
+        "price": "8,50 €",
+        "tags": []
+      },
+      {
+        "main": "Polenovka na belo, bela polenta",
+        "detail": "",
+        "price": "15,00 €",
+        "tags": []
+      },
+      {
+        "main": "Vampi po tržaško, rumena polenta",
+        "detail": "",
+        "price": "6,50 €",
+        "tags": []
+      },
+      {
+        "main": "Nadevan jajčevec s kvinojo in pistacijo na rukoli, omaka grškega jogurta z origanom, pečeni sveži šampinjoni",
+        "detail": "",
+        "price": "7,50 €",
         "tags": []
       }
     ]
