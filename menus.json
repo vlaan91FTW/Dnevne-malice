@@ -116,8 +116,8 @@
     "url": "https://edarestavracija.si/kosila-malice",
     "menu": [
       {
-        "main": "Ker podatki trenutno niso na voljo, meni še ni naložen. Prosimo, poskusite kasneje",
-        "detail": "",
+        "main": "Meni za dan četrtek ni objavljen",
+        "detail": "Preverite kasneje",
         "price": "",
         "tags": []
       }
@@ -196,20 +196,8 @@
     "url": "https://hotelsabotin.com/posebne-ponudbe/malice-in-kosila-sa/",
     "menu": [
       {
-        "main": "Goveja juha",
-        "detail": "Dunajski zrezek s pomfrijem, Solata",
-        "price": "",
-        "tags": []
-      },
-      {
-        "main": "Ravioli s pršutom in porom",
-        "detail": "Solata",
-        "price": "",
-        "tags": []
-      },
-      {
-        "main": "Vege krožnik",
-        "detail": "Solata",
+        "main": "Meni za dan četrtek ni objavljen",
+        "detail": "Preverite kasneje",
         "price": "",
         "tags": []
       }
@@ -221,45 +209,45 @@
     "url": "https://www.restavracija-vrtnica.si/",
     "menu": [
       {
-        "main": "Goveja juha ali juha iz svežih šampinjonov s krompirjevimi kockami Domači polpeti, pražen krompir, paradižnikova omaka Solata.",
+        "main": "Goveja juha ali fižolova mineštra s paštico Ocvrt sir s francosko solato Solata.",
         "detail": "",
         "price": "9,40 €",
         "tags": []
       },
       {
-        "main": "Zelenjavni krožnik: pražen krompir, kremna špinača, kuhan brstični ohrovt z olivnim oljem",
+        "main": "Zelenjavni krožnik: ocvrt krompirček (pomfri), baby korenček z olivnim oljem in peteršiljem, dušeno domače kislo zelje",
         "detail": "",
         "price": "5,90 €",
         "tags": []
       },
       {
-        "main": "Pečen piščančji file z žara, priloga po izbiri",
+        "main": "File purana po tolminsko, krompirjevi njoki",
+        "detail": "",
+        "price": "8,20 €",
+        "tags": []
+      },
+      {
+        "main": "Piščančje perutničke BBQ",
         "detail": "",
         "price": "7,90 €",
         "tags": []
       },
       {
-        "main": "Svinjski file v omaki tartufa, skutni štruklji",
-        "detail": "",
-        "price": "9,90 €",
-        "tags": []
-      },
-      {
-        "main": "Ocvrti lignji, maslen krompir z mlado špinačo",
-        "detail": "",
-        "price": "9,90 €",
-        "tags": []
-      },
-      {
-        "main": "Piščanec po sečuansko, riž",
-        "detail": "",
-        "price": "8,50 €",
-        "tags": []
-      },
-      {
-        "main": "Mlad sir z žara, zeliščna omaka, pečena zelenjava",
+        "main": "Ocvrte sardele, okisan krompir s čebulo",
         "detail": "",
         "price": "7,90 €",
+        "tags": []
+      },
+      {
+        "main": "Prekmurski bograč s kuhanim krompirjem",
+        "detail": "",
+        "price": "8,20 €",
+        "tags": []
+      },
+      {
+        "main": "Zelenjavni steak na špinačnem pireju z blago sirovo omako",
+        "detail": "",
+        "price": "7,50 €",
         "tags": []
       }
     ]
