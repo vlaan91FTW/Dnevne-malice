@@ -54,14 +54,8 @@
     "url": "https://prihrastu.si/dnevna-kosila",
     "menu": [
       {
-        "main": "Kosilo",
-        "detail": "Koruzna mineštra / Piščančji file v jurčkovi omaki s skutnimi štruklji / Solata in sladica",
-        "price": "",
-        "tags": []
-      },
-      {
-        "main": "Malica",
-        "detail": "Sojini polpeti s fino sirovo omako in sladkim krompirjem / Solata ali sladica",
+        "main": "Meni za dan petek ni objavljen",
+        "detail": "Preverite kasneje",
         "price": "",
         "tags": []
       }
@@ -73,39 +67,9 @@
     "url": "https://www.gostilna-zvezda.si/",
     "menu": [
       {
-        "main": "Ješprenka, Ljubljanski s krompirjem",
-        "detail": "+Solata in sladica",
-        "price": "10.00",
-        "tags": []
-      },
-      {
-        "main": "Ljubljanski s krompirjem",
-        "detail": "+Solata ali sladica",
-        "price": "8.00",
-        "tags": []
-      },
-      {
-        "main": "Žlikrofi s pršutom,rukolo in smetano",
-        "detail": "+Solata ali sladica",
-        "price": "8.00",
-        "tags": []
-      },
-      {
-        "main": "Piščančje nogice v pečici z duveč rižem",
-        "detail": "+Solata ali sladica",
-        "price": "8.00",
-        "tags": []
-      },
-      {
-        "main": "Ješprenka s klobaso",
-        "detail": "+Solata ali sladica",
-        "price": "8.00",
-        "tags": []
-      },
-      {
-        "main": "Pice ni",
-        "detail": "+Solata ali sladica",
-        "price": "8.00",
+        "main": "Meni za dan petek ni objavljen",
+        "detail": "Preverite kasneje",
+        "price": "",
         "tags": []
       }
     ]
@@ -116,7 +80,7 @@
     "url": "https://edarestavracija.si/kosila-malice",
     "menu": [
       {
-        "main": "Meni za dan četrtek ni objavljen",
+        "main": "Meni za dan petek ni objavljen",
         "detail": "Preverite kasneje",
         "price": "",
         "tags": []
@@ -129,63 +93,9 @@
     "url": "https://pojedina.com/r/nova-gorica-interspar/",
     "menu": [
       {
-        "main": "Segedin golaž, slan krompir",
-        "detail": "",
-        "price": "8,76 €",
-        "tags": []
-      },
-      {
-        "main": "Hrustljavo ocvrt file lososa, ohrovt s krompirjem",
-        "detail": "",
-        "price": "8,76 €",
-        "tags": []
-      },
-      {
-        "main": "Ričet s klobaso, 120 g kruha",
-        "detail": "",
-        "price": "8,76 €",
-        "tags": []
-      },
-      {
-        "main": "Ohrovtove sarmice z ajdovo kašo, krompirjev pire",
-        "detail": "",
-        "price": "8,76 €",
-        "tags": []
-      },
-      {
-        "main": "Piščančji medaljoni, priloga",
-        "detail": "",
-        "price": "8,76 €",
-        "tags": []
-      },
-      {
-        "main": "Ocvrt sir, dollar chips, tatarska omaka",
-        "detail": "",
-        "price": "8,76 €",
-        "tags": []
-      },
-      {
-        "main": "Puranji zrezek na žaru, priloga",
-        "detail": "",
-        "price": "8,76 €",
-        "tags": []
-      },
-      {
-        "main": "Solata iz solatnega bara, 400 g, (tunina)",
-        "detail": "",
-        "price": "8,76 €",
-        "tags": []
-      },
-      {
-        "main": "Dunajski zrezek (piščančji), pomfrit",
-        "detail": "",
-        "price": "8,76 €",
-        "tags": []
-      },
-      {
-        "main": "Postrv file, zelenjava z žara",
-        "detail": "",
-        "price": "8,76 €",
+        "main": "Meni za dan petek ni objavljen",
+        "detail": "Preverite kasneje",
+        "price": "",
         "tags": []
       }
     ]
@@ -196,7 +106,7 @@
     "url": "https://hotelsabotin.com/posebne-ponudbe/malice-in-kosila-sa/",
     "menu": [
       {
-        "main": "Meni za dan četrtek ni objavljen",
+        "main": "Meni za dan petek ni objavljen",
         "detail": "Preverite kasneje",
         "price": "",
         "tags": []
@@ -209,45 +119,9 @@
     "url": "https://www.restavracija-vrtnica.si/",
     "menu": [
       {
-        "main": "Goveja juha ali fižolova mineštra s paštico Ocvrt sir s francosko solato Solata.",
-        "detail": "",
-        "price": "9,40 €",
-        "tags": []
-      },
-      {
-        "main": "Zelenjavni krožnik: ocvrt krompirček (pomfri), baby korenček z olivnim oljem in peteršiljem, dušeno domače kislo zelje",
-        "detail": "",
-        "price": "5,90 €",
-        "tags": []
-      },
-      {
-        "main": "File purana po tolminsko, krompirjevi njoki",
-        "detail": "",
-        "price": "8,20 €",
-        "tags": []
-      },
-      {
-        "main": "Piščančje perutničke BBQ",
-        "detail": "",
-        "price": "7,90 €",
-        "tags": []
-      },
-      {
-        "main": "Ocvrte sardele, okisan krompir s čebulo",
-        "detail": "",
-        "price": "7,90 €",
-        "tags": []
-      },
-      {
-        "main": "Prekmurski bograč s kuhanim krompirjem",
-        "detail": "",
-        "price": "8,20 €",
-        "tags": []
-      },
-      {
-        "main": "Zelenjavni steak na špinačnem pireju z blago sirovo omako",
-        "detail": "",
-        "price": "7,50 €",
+        "main": "Meni za dan petek ni objavljen",
+        "detail": "Preverite kasneje",
+        "price": "",
         "tags": []
       }
     ]
