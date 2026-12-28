@@ -54,8 +54,8 @@
     "url": "https://prihrastu.si/dnevna-kosila",
     "menu": [
       {
-        "main": "Meni za dan petek ni objavljen",
-        "detail": "Preverite kasneje",
+        "main": "Kosilo",
+        "detail": "Brokoli juha / Puran po tolminsko, ocvrt krompir in dušena zelenjava / Solata in sladica",
         "price": "",
         "tags": []
       }
@@ -67,9 +67,39 @@
     "url": "https://www.gostilna-zvezda.si/",
     "menu": [
       {
-        "main": "Meni za dan petek ni objavljen",
-        "detail": "Preverite kasneje",
-        "price": "",
+        "main": "se vidimo 4.1. srečno in zdravo",
+        "detail": "+Solata in sladica",
+        "price": "10.00",
+        "tags": []
+      },
+      {
+        "main": "",
+        "detail": "+Solata ali sladica",
+        "price": "8.00",
+        "tags": []
+      },
+      {
+        "main": "",
+        "detail": "+Solata ali sladica",
+        "price": "8.00",
+        "tags": []
+      },
+      {
+        "main": "",
+        "detail": "+Solata ali sladica",
+        "price": "8.00",
+        "tags": []
+      },
+      {
+        "main": "",
+        "detail": "+Solata ali sladica",
+        "price": "8.00",
+        "tags": []
+      },
+      {
+        "main": "",
+        "detail": "+Solata ali sladica",
+        "price": "8.00",
         "tags": []
       }
     ]
@@ -80,9 +110,39 @@
     "url": "https://edarestavracija.si/kosila-malice",
     "menu": [
       {
-        "main": "Meni za dan petek ni objavljen",
-        "detail": "Preverite kasneje",
-        "price": "",
+        "main": "Jota",
+        "detail": "Jota",
+        "price": "4.00 €",
+        "tags": []
+      },
+      {
+        "main": "Čičerikin curry z mladim porom in korenjem",
+        "detail": "Curry di ceci con porri novelli e carote",
+        "price": "7.50 €",
+        "tags": []
+      },
+      {
+        "main": "Mehiške testenine z zelenjavo in koščki purana",
+        "detail": "Pasta in stile messicano con verdure e pezzetti di tacchino",
+        "price": "8.00 €",
+        "tags": []
+      },
+      {
+        "main": "Svinjski medaljoni v poprovi omaki, pire krompir, korenček",
+        "detail": "Medaglioni di maiale in salsa al pepe, purè di patate, carote",
+        "price": "8.00 €",
+        "tags": []
+      },
+      {
+        "main": "Fit krožnik",
+        "detail": "Piatto Fit (tacchino alla griglia, riso e verdure)",
+        "price": "8.50 €",
+        "tags": []
+      },
+      {
+        "main": "Dnevna sladica",
+        "detail": "Dolce del giorno",
+        "price": "2.50 €",
         "tags": []
       }
     ]
@@ -93,9 +153,63 @@
     "url": "https://pojedina.com/r/nova-gorica-interspar/",
     "menu": [
       {
-        "main": "Meni za dan petek ni objavljen",
-        "detail": "Preverite kasneje",
-        "price": "",
+        "main": "Makaronovo meso, riban sir",
+        "detail": "",
+        "price": "8,76 €",
+        "tags": []
+      },
+      {
+        "main": "Puranji zrezek, naravna omaka, zelenjavni riž",
+        "detail": "",
+        "price": "8,76 €",
+        "tags": []
+      },
+      {
+        "main": "Pašta fižol s klobaso, 120 g kruha",
+        "detail": "",
+        "price": "8,76 €",
+        "tags": []
+      },
+      {
+        "main": "Krompirjevi njoki, smetanova omaka z mlado špinačo in pomarančnim poprom",
+        "detail": "",
+        "price": "8,76 €",
+        "tags": []
+      },
+      {
+        "main": "Piščančji medaljoni, priloga",
+        "detail": "",
+        "price": "8,76 €",
+        "tags": []
+      },
+      {
+        "main": "Ocvrt sir, dollar chips, tatarska omaka",
+        "detail": "",
+        "price": "8,76 €",
+        "tags": []
+      },
+      {
+        "main": "Puranji zrezek na žaru, priloga",
+        "detail": "",
+        "price": "8,76 €",
+        "tags": []
+      },
+      {
+        "main": "Solata iz solatnega bara, 400 g, (tunina)",
+        "detail": "",
+        "price": "8,76 €",
+        "tags": []
+      },
+      {
+        "main": "Dunajski zrezek (piščančji), pomfrit",
+        "detail": "",
+        "price": "8,76 €",
+        "tags": []
+      },
+      {
+        "main": "Postrv file, zelenjava z žara",
+        "detail": "",
+        "price": "8,76 €",
         "tags": []
       }
     ]
@@ -106,8 +220,20 @@
     "url": "https://hotelsabotin.com/posebne-ponudbe/malice-in-kosila-sa/",
     "menu": [
       {
-        "main": "Meni za dan petek ni objavljen",
-        "detail": "Preverite kasneje",
+        "main": "Prežganka",
+        "detail": "Piščančji file s štruklji v smetanovi omaki, mešana zelenjava, Solata",
+        "price": "",
+        "tags": []
+      },
+      {
+        "main": "Mesni čili s fokačo",
+        "detail": "Solata",
+        "price": "",
+        "tags": []
+      },
+      {
+        "main": "Testenine s pestom",
+        "detail": "Solata",
         "price": "",
         "tags": []
       }
@@ -119,9 +245,45 @@
     "url": "https://www.restavracija-vrtnica.si/",
     "menu": [
       {
-        "main": "Meni za dan petek ni objavljen",
-        "detail": "Preverite kasneje",
-        "price": "",
+        "main": "Goveja juha ali kremna grahova juha z ingverjem Počasi pečen svinjski vrat v omaki gozdnih gob, maslen riž Solata.",
+        "detail": "",
+        "price": "9,40 €",
+        "tags": []
+      },
+      {
+        "main": "Zelenjavni krožnik: maslen riž, grah na rdeče z zelenjavo, brokolijev narastek",
+        "detail": "",
+        "price": "5,90 €",
+        "tags": []
+      },
+      {
+        "main": "Puranji file v masleni omaki z žajbljem, dolar krompir",
+        "detail": "",
+        "price": "7,90 €",
+        "tags": []
+      },
+      {
+        "main": "Goveji burger s karamelizirano čebulo, gorgonzolo in rukolo, priloga po izbiri",
+        "detail": "",
+        "price": "8,50 €",
+        "tags": []
+      },
+      {
+        "main": "Ribji brodet z rumeno polento",
+        "detail": "",
+        "price": "8,50 €",
+        "tags": []
+      },
+      {
+        "main": "Jota z domačo klobaso",
+        "detail": "",
+        "price": "6,90 €",
+        "tags": []
+      },
+      {
+        "main": "Ješprenova rižota s treviškim radičem, staranim sirom in sladko vinsko redukcijo",
+        "detail": "",
+        "price": "7,90 €",
         "tags": []
       }
     ]
