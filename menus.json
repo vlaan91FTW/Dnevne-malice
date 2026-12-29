@@ -54,8 +54,8 @@
     "url": "https://prihrastu.si/dnevna-kosila",
     "menu": [
       {
-        "main": "Ker podatki trenutno niso na voljo, meni še ni naložen. Prosimo, poskusite kasneje",
-        "detail": "",
+        "main": "Meni za dan torek ni objavljen",
+        "detail": "Preverite kasneje",
         "price": "",
         "tags": []
       }
@@ -67,8 +67,8 @@
     "url": "https://www.gostilna-zvezda.si/",
     "menu": [
       {
-        "main": "Ker podatki trenutno niso na voljo, meni še ni naložen. Prosimo, poskusite kasneje",
-        "detail": "",
+        "main": "Meni za dan torek ni objavljen",
+        "detail": "Preverite kasneje",
         "price": "",
         "tags": []
       }
@@ -80,9 +80,45 @@
     "url": "https://edarestavracija.si/kosila-malice",
     "menu": [
       {
-        "main": "Ker podatki trenutno niso na voljo, meni še ni naložen. Prosimo, poskusite kasneje",
-        "detail": "",
-        "price": "",
+        "main": "Ječmenka",
+        "detail": "Minestra di orzo",
+        "price": "4.00 €",
+        "tags": []
+      },
+      {
+        "main": "Vampi, polenta",
+        "detail": "Trippa, polenta",
+        "price": "7.50 €",
+        "tags": []
+      },
+      {
+        "main": "Špinačna lazanja, preliv",
+        "detail": "Lasagna di spinaci, condimento",
+        "price": "7.50 €",
+        "tags": []
+      },
+      {
+        "main": "Ocvrti oslič, francoska solata",
+        "detail": "Nasello fritto, insalata russa",
+        "price": "8.00 €",
+        "tags": []
+      },
+      {
+        "main": "Piščančje rezine v nacho omaki, dušeni riž",
+        "detail": "Striscioline di pollo in salsa nacho, riso al vapore",
+        "price": "8.00 €",
+        "tags": []
+      },
+      {
+        "main": "Fit krožnik (puran na žaru, riž, zelenjava)",
+        "detail": "Piatto Fit (tacchino alla griglia, riso, verdure)",
+        "price": "8.50 €",
+        "tags": []
+      },
+      {
+        "main": "Dnevna sladica",
+        "detail": "Dolce del giorno",
+        "price": "2.50 €",
         "tags": []
       }
     ]
@@ -185,9 +221,45 @@
     "url": "https://www.restavracija-vrtnica.si/",
     "menu": [
       {
-        "main": "Ker podatki trenutno niso na voljo, meni še ni naložen. Prosimo, poskusite kasneje",
+        "main": "Goveja juha ali kremna cvetačna juha s kruhovimi kockami Piščančji file z žara, domači krompir iz pečice Solata.",
         "detail": "",
-        "price": "",
+        "price": "9,40 €",
+        "tags": []
+      },
+      {
+        "main": "Zelenjavni krožnik: ocvrti jajčevci, domač krompir iz pečice, peperonata",
+        "detail": "",
+        "price": "5,90 €",
+        "tags": []
+      },
+      {
+        "main": "Mesna lazanja z bolonjsko omako",
+        "detail": "",
+        "price": "8,20 €",
+        "tags": []
+      },
+      {
+        "main": "Jagenjček iz pečice s krompirjem in zelenjavo",
+        "detail": "",
+        "price": "9,90 €",
+        "tags": []
+      },
+      {
+        "main": "File brancina z dalmatinsko prilogo",
+        "detail": "",
+        "price": "13,00 €",
+        "tags": []
+      },
+      {
+        "main": "Pasulj, klobasa ali hrenovka",
+        "detail": "",
+        "price": "6,50 €",
+        "tags": []
+      },
+      {
+        "main": "Bučni njoki v omaki štirih sirov s praženimi pinjolami in granatnim jabolkom",
+        "detail": "",
+        "price": "8,20 €",
         "tags": []
       }
     ]
