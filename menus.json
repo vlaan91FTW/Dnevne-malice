@@ -54,8 +54,8 @@
     "url": "https://prihrastu.si/dnevna-kosila",
     "menu": [
       {
-        "main": "Meni za dan torek ni objavljen",
-        "detail": "Preverite kasneje",
+        "main": "Ker podatki trenutno niso na voljo, meni še ni naložen. Prosimo, poskusite kasneje",
+        "detail": "",
         "price": "",
         "tags": []
       }
@@ -67,8 +67,8 @@
     "url": "https://www.gostilna-zvezda.si/",
     "menu": [
       {
-        "main": "Meni za dan torek ni objavljen",
-        "detail": "Preverite kasneje",
+        "main": "Ker podatki trenutno niso na voljo, meni še ni naložen. Prosimo, poskusite kasneje",
+        "detail": "",
         "price": "",
         "tags": []
       }
