@@ -54,8 +54,8 @@
     "url": "https://prihrastu.si/dnevna-kosila",
     "menu": [
       {
-        "main": "Ker podatki trenutno niso na voljo, meni še ni naložen. Prosimo, poskusite kasneje",
-        "detail": "",
+        "main": "Meni za dan sreda ni objavljen",
+        "detail": "Preverite kasneje",
         "price": "",
         "tags": []
       }
@@ -67,9 +67,39 @@
     "url": "https://www.gostilna-zvezda.si/",
     "menu": [
       {
-        "main": "Ker podatki trenutno niso na voljo, meni še ni naložen. Prosimo, poskusite kasneje",
-        "detail": "",
-        "price": "",
+        "main": "Zvezda je na dopustu,vidimo se ponovno 4.1.2027.Vesele praznike",
+        "detail": "+Solata in sladica",
+        "price": "10.00",
+        "tags": []
+      },
+      {
+        "main": "",
+        "detail": "+Solata ali sladica",
+        "price": "8.00",
+        "tags": []
+      },
+      {
+        "main": "",
+        "detail": "+Solata ali sladica",
+        "price": "8.00",
+        "tags": []
+      },
+      {
+        "main": "",
+        "detail": "+Solata ali sladica",
+        "price": "8.00",
+        "tags": []
+      },
+      {
+        "main": "",
+        "detail": "+Solata ali sladica",
+        "price": "8.00",
+        "tags": []
+      },
+      {
+        "main": "ne",
+        "detail": "+Solata ali sladica",
+        "price": "8.00",
         "tags": []
       }
     ]
@@ -80,9 +110,39 @@
     "url": "https://edarestavracija.si/kosila-malice",
     "menu": [
       {
-        "main": "Ker podatki trenutno niso na voljo, meni še ni naložen. Prosimo, poskusite kasneje",
-        "detail": "",
-        "price": "",
+        "main": "Goveja juha",
+        "detail": "Zuppa di manzo",
+        "price": "2.00 €",
+        "tags": []
+      },
+      {
+        "main": "Vegi tortilja, solata ali krompirček",
+        "detail": "Tortilla vegetariana, insalata o patatine fritte",
+        "price": "7.50 €",
+        "tags": []
+      },
+      {
+        "main": "Piščančji kebab krožnik (meso, krompirček, solata, preliv)",
+        "detail": "Piatto di kebab di pollo (carne, patatine fritte, insalata, condimento)",
+        "price": "8.50 €",
+        "tags": []
+      },
+      {
+        "main": "Goveji zrezek v omaki, pire krompir, zelenjava",
+        "detail": "Bistecca di manzo in salsa, purè di patate, verdure",
+        "price": "9.00 €",
+        "tags": []
+      },
+      {
+        "main": "Fit krožnik",
+        "detail": "Piatto Fit (tacchino alla griglia, riso e verdure)",
+        "price": "8.50 €",
+        "tags": []
+      },
+      {
+        "main": "Dnevna sladica",
+        "detail": "Dolce del giorno",
+        "price": "2.50 €",
         "tags": []
       }
     ]
@@ -185,9 +245,45 @@
     "url": "https://www.restavracija-vrtnica.si/",
     "menu": [
       {
-        "main": "Ker podatki trenutno niso na voljo, meni še ni naložen. Prosimo, poskusite kasneje",
+        "main": "Goveja juha ali paradižnikova juha z rižem Štefani pečenka, pire krompir in paradižnikova omaka Solata.",
         "detail": "",
-        "price": "",
+        "price": "9,40 €",
+        "tags": []
+      },
+      {
+        "main": "Zelenjavni krožnik: pire krompir, blitva in kuhan stročji fižol z olivnim oljem",
+        "detail": "",
+        "price": "5,90 €",
+        "tags": []
+      },
+      {
+        "main": "Marinirano hrustljavo piščančje bedro brez kosti z žara, kus kus z zelenjavo",
+        "detail": "",
+        "price": "7,90 €",
+        "tags": []
+      },
+      {
+        "main": "Dušeno goveje pleče v kraški omaki, kruhova rolada",
+        "detail": "",
+        "price": "8,50 €",
+        "tags": []
+      },
+      {
+        "main": "File atlantskega lososa z žara s pečenimi gomoljnicami in svežimi šampinjoni",
+        "detail": "",
+        "price": "13,00 €",
+        "tags": []
+      },
+      {
+        "main": "Vampi po tržaško z rumeno polento",
+        "detail": "",
+        "price": "6,50 €",
+        "tags": []
+      },
+      {
+        "main": "Skutno-špinačna zloženka z omako hollandaise",
+        "detail": "",
+        "price": "7,50 €",
         "tags": []
       }
     ]
