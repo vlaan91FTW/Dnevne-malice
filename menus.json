@@ -67,39 +67,9 @@
     "url": "https://www.gostilna-zvezda.si/",
     "menu": [
       {
-        "main": "Zvezda je na dopustu,vidimo se ponovno 4.1.2027.Vesele praznike",
-        "detail": "+Solata in sladica",
-        "price": "10.00",
-        "tags": []
-      },
-      {
-        "main": "",
-        "detail": "+Solata ali sladica",
-        "price": "8.00",
-        "tags": []
-      },
-      {
-        "main": "",
-        "detail": "+Solata ali sladica",
-        "price": "8.00",
-        "tags": []
-      },
-      {
-        "main": "",
-        "detail": "+Solata ali sladica",
-        "price": "8.00",
-        "tags": []
-      },
-      {
-        "main": "",
-        "detail": "+Solata ali sladica",
-        "price": "8.00",
-        "tags": []
-      },
-      {
-        "main": "Pice ni",
-        "detail": "+Solata ali sladica",
-        "price": "8.00",
+        "main": "Meni za dan četrtek ni objavljen",
+        "detail": "Preverite kasneje",
+        "price": "",
         "tags": []
       }
     ]
@@ -203,39 +173,9 @@
     "url": "https://www.restavracija-vrtnica.si/",
     "menu": [
       {
-        "main": "Goveja juha ali fižolova mineštra s paštico Ocvrt sir s francosko solato Solata.",
-        "detail": "",
-        "price": "9,40 €",
-        "tags": []
-      },
-      {
-        "main": "Zelenjavni krožnik: ocvrt krompirček (pomfri), baby korenček z olivnim oljem in peteršiljem, dušeno domače kislo zelje",
-        "detail": "",
-        "price": "5,90 €",
-        "tags": []
-      },
-      {
-        "main": "File purana po tolminsko, krompirjevi njoki",
-        "detail": "",
-        "price": "8,20 €",
-        "tags": []
-      },
-      {
-        "main": "Ocvrte sardele, okisan krompir s čebulo",
-        "detail": "",
-        "price": "7,90 €",
-        "tags": []
-      },
-      {
-        "main": "Prekmurski bograč s kuhanim krompirjem",
-        "detail": "",
-        "price": "8,20 €",
-        "tags": []
-      },
-      {
-        "main": "Sir z žara, priloga po izbiri",
-        "detail": "",
-        "price": "7,50 €",
+        "main": "Meni za dan četrtek ni objavljen",
+        "detail": "Preverite kasneje",
+        "price": "",
         "tags": []
       }
     ]
