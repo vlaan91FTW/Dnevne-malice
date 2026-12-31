@@ -67,9 +67,39 @@
     "url": "https://www.gostilna-zvezda.si/",
     "menu": [
       {
-        "main": "Meni za dan četrtek ni objavljen",
-        "detail": "Preverite kasneje",
-        "price": "",
+        "main": "Zvezda je na dopustu,vidimo se ponovno 4.1.2027.Vesele praznike",
+        "detail": "+Solata in sladica",
+        "price": "10.00",
+        "tags": []
+      },
+      {
+        "main": "",
+        "detail": "+Solata ali sladica",
+        "price": "8.00",
+        "tags": []
+      },
+      {
+        "main": "",
+        "detail": "+Solata ali sladica",
+        "price": "8.00",
+        "tags": []
+      },
+      {
+        "main": "",
+        "detail": "+Solata ali sladica",
+        "price": "8.00",
+        "tags": []
+      },
+      {
+        "main": "",
+        "detail": "+Solata ali sladica",
+        "price": "8.00",
+        "tags": []
+      },
+      {
+        "main": "Pice ni",
+        "detail": "+Solata ali sladica",
+        "price": "8.00",
         "tags": []
       }
     ]
@@ -173,9 +203,45 @@
     "url": "https://www.restavracija-vrtnica.si/",
     "menu": [
       {
-        "main": "Meni za dan četrtek ni objavljen",
-        "detail": "Preverite kasneje",
-        "price": "",
+        "main": "Goveja juha ali čičerikina kremna juha s kurkumo in sladko smetano Svinjski kare v omaki iz gob šitak, masleni riž s pehtranom Solata.",
+        "detail": "",
+        "price": "9,40 €",
+        "tags": []
+      },
+      {
+        "main": "Zelenjavni krožnik: riž s pehtranom, dušeno sladko zelje s kumino, kuhana cvetača z maslom",
+        "detail": "",
+        "price": "5,90 €",
+        "tags": []
+      },
+      {
+        "main": "Puranja rolada s korenčkom in špinačo, masleni krompir s peteršiljem in olivnim oljem",
+        "detail": "",
+        "price": "8,20 €",
+        "tags": []
+      },
+      {
+        "main": "Mehiška piščančja tortilja, omaka nacho, priloga",
+        "detail": "",
+        "price": "8,20 €",
+        "tags": []
+      },
+      {
+        "main": "Ocvrte sardele, okisani krompir s pečenim janežem",
+        "detail": "",
+        "price": "7,90 €",
+        "tags": []
+      },
+      {
+        "main": "Chili con carne, ocvrti krompirjevi krhlji z dimljeno papriko",
+        "detail": "",
+        "price": "8,50 €",
+        "tags": []
+      },
+      {
+        "main": "Paprika, nadevana z ajdovo kašo, zelenjavo in gobami, pire iz gomolja zelene",
+        "detail": "",
+        "price": "7,50 €",
         "tags": []
       }
     ]
