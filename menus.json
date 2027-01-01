@@ -54,7 +54,7 @@
     "url": "https://prihrastu.si/dnevna-kosila",
     "menu": [
       {
-        "main": "Meni za dan četrtek ni objavljen",
+        "main": "Meni za dan petek ni objavljen",
         "detail": "Preverite kasneje",
         "price": "",
         "tags": []
@@ -97,7 +97,7 @@
         "tags": []
       },
       {
-        "main": "Pice ni",
+        "main": "",
         "detail": "+Solata ali sladica",
         "price": "8.00",
         "tags": []
@@ -110,7 +110,7 @@
     "url": "https://edarestavracija.si/kosila-malice",
     "menu": [
       {
-        "main": "Meni za dan četrtek ni objavljen",
+        "main": "Meni za dan petek ni objavljen",
         "detail": "Preverite kasneje",
         "price": "",
         "tags": []
@@ -123,63 +123,9 @@
     "url": "https://pojedina.com/r/nova-gorica-interspar/",
     "menu": [
       {
-        "main": "Piščančja prsa, gobova omaka, koruzni ocvrtki",
-        "detail": "",
-        "price": "8,76 €",
-        "tags": []
-      },
-      {
-        "main": "Ocvrti mesni kaneloni, mehiški riž",
-        "detail": "",
-        "price": "8,76 €",
-        "tags": []
-      },
-      {
-        "main": "Ričet s klobaso, 120 g kruha",
-        "detail": "",
-        "price": "8,76 €",
-        "tags": []
-      },
-      {
-        "main": "Ajdovi polpeti s kvinojo, divji riž z jurčki",
-        "detail": "",
-        "price": "8,76 €",
-        "tags": []
-      },
-      {
-        "main": "Piščančji medaljoni, priloga",
-        "detail": "",
-        "price": "8,76 €",
-        "tags": []
-      },
-      {
-        "main": "Ocvrt sir, dollar chips, tatarska omaka",
-        "detail": "",
-        "price": "8,76 €",
-        "tags": []
-      },
-      {
-        "main": "Puranji zrezek na žaru, priloga",
-        "detail": "",
-        "price": "8,76 €",
-        "tags": []
-      },
-      {
-        "main": "Solata iz solatnega bara, 400 g, (tunina)",
-        "detail": "",
-        "price": "8,76 €",
-        "tags": []
-      },
-      {
-        "main": "Dunajski zrezek (piščančji), pomfrit",
-        "detail": "",
-        "price": "8,76 €",
-        "tags": []
-      },
-      {
-        "main": "Postrv file, zelenjava z žara",
-        "detail": "",
-        "price": "8,76 €",
+        "main": "Meni za dan petek ni objavljen",
+        "detail": "Preverite kasneje",
+        "price": "",
         "tags": []
       }
     ]
@@ -190,7 +136,7 @@
     "url": "https://hotelsabotin.com/posebne-ponudbe/malice-in-kosila-sa/",
     "menu": [
       {
-        "main": "Meni za dan četrtek ni objavljen",
+        "main": "Meni za dan petek ni objavljen",
         "detail": "Preverite kasneje",
         "price": "",
         "tags": []
@@ -203,45 +149,45 @@
     "url": "https://www.restavracija-vrtnica.si/",
     "menu": [
       {
-        "main": "Goveja juha ali čičerikina kremna juha s kurkumo in sladko smetano Svinjski kare v omaki iz gob šitak, masleni riž s pehtranom Solata.",
+        "main": "Goveja juha ali zelenjavna juha z mediteranskimi zelišči Piščančji file z žara z domačim pečenim krompirjem z rožmarinom Solata.",
         "detail": "",
         "price": "9,40 €",
         "tags": []
       },
       {
-        "main": "Zelenjavni krožnik: riž s pehtranom, dušeno sladko zelje s kumino, kuhana cvetača z maslom",
+        "main": "Zelenjavni krožnik: domači pečeni krompir z rožmarinom, kremna špinača, gratinirani brstični ohrovt",
         "detail": "",
         "price": "5,90 €",
         "tags": []
       },
       {
-        "main": "Puranja rolada s korenčkom in špinačo, masleni krompir s peteršiljem in olivnim oljem",
-        "detail": "",
-        "price": "8,20 €",
-        "tags": []
-      },
-      {
-        "main": "Mehiška piščančja tortilja, omaka nacho, priloga",
-        "detail": "",
-        "price": "8,20 €",
-        "tags": []
-      },
-      {
-        "main": "Ocvrte sardele, okisani krompir s pečenim janežem",
-        "detail": "",
-        "price": "7,90 €",
-        "tags": []
-      },
-      {
-        "main": "Chili con carne, ocvrti krompirjevi krhlji z dimljeno papriko",
+        "main": "Polnjena vešalica s prebrancem",
         "detail": "",
         "price": "8,50 €",
         "tags": []
       },
       {
-        "main": "Paprika, nadevana z ajdovo kašo, zelenjavo in gobami, pire iz gomolja zelene",
+        "main": "Počasi pečena baby telečja kračka, naravna omaka demi-glace, kremna polenta s parmezanom in maslom",
         "detail": "",
-        "price": "7,50 €",
+        "price": "9,90 €",
+        "tags": []
+      },
+      {
+        "main": "Ocvrti lignji, dalmatinska priloga",
+        "detail": "",
+        "price": "9,90 €",
+        "tags": []
+      },
+      {
+        "main": "Dušeno zajčje bedro v vinski in zeliščni omaki, ajdovi štruklji",
+        "detail": "",
+        "price": "8,50 €",
+        "tags": []
+      },
+      {
+        "main": "Domači skutni štruklji z jurčkovo omako in naribano gorgonzolo",
+        "detail": "",
+        "price": "8,20 €",
         "tags": []
       }
     ]
